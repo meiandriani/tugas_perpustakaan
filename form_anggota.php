@@ -25,10 +25,12 @@ $status = isset($_GET["status"]) ? $_GET["status"] : "";
 </head>
 <body>
     <h1>Form Pendaftaran anggota Perpustakaan Kampus</h1>
-
+    
     <?php if ($status === "sukses") { ?>
         <p class = "sukses"> Data anggota berhasil disimpan.</p>
     <?php } ?>
+
+    <button><a href="data_anggota.php">Lihat Data Anggota</a></button>
 
     <form action="proses_anggota.php" method="post">
         <label for="no_anggota">Nomor Anggota</label>
